@@ -1,12 +1,12 @@
 # US Legal & Compliance Jobs
 
-Open legal and compliance roles at US employers: 99 legal and compliance roles at 65 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=legal).** Last updated 2026-12-06.
+Open legal and compliance roles at US employers: 91 legal and compliance roles at 60 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=legal).** Last updated 2026-12-07.
 
-All 99 are listed below. Browse the newest on [warmada.com/jobs/legal](https://warmada.com/jobs/legal?utm_source=github&utm_medium=list&utm_campaign=legal).
+All 91 are listed below. Browse the newest on [warmada.com/jobs/legal](https://warmada.com/jobs/legal?utm_source=github&utm_medium=list&utm_campaign=legal).
 
-**By city:** New York (17) · San Francisco (15) · Austin (3) · Chicago (3) · Los Angeles (6) · Denver (1) · Washington, DC (2) · Dallas (2) · Philadelphia (1) · Remote (17) · Elsewhere in the US (32)
+**By city:** New York (17) · San Francisco (12) · Austin (3) · Chicago (3) · Los Angeles (5) · Denver (1) · Washington, DC (2) · Dallas (2) · Philadelphia (1) · Remote (13) · Elsewhere in the US (32)
 
-**How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever and Workday every day and keeps the postings that name a US location. A role is on this list when keywords in its title say it is a legal and compliance role, so one can land on the wrong list. A role in several cities is listed once, under the first of them. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
+**How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday and Eightfold every day and keeps the postings that name a US location. A role is on this list when keywords in its title say it is a legal and compliance role, so one can land on the wrong list. A role in several cities is listed once, under the first of them. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
 A bad listing? Email hello@warmada.com with the link.
 
@@ -32,7 +32,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [Ripple](https://warmada.com/companies/ripple?utm_source=github&utm_medium=list&utm_campaign=legal) | Senior Legal Counsel | New York, NY, United States | Nov 24 | [Apply](https://ripple.com/careers/all-jobs/job/8406726?gh_jid=8406726) · [Find the hiring manager](https://warmada.com/job/ripple-senior-legal-counsel-07c24f1a-1a7f-4876-a9d4-4cf507dfd578?utm_source=github&utm_medium=list&utm_campaign=legal) |
 | Peregrine Technologies | Governance, Risk &amp; Compliance (GRC) Analyst (Washington D.C. or NYC office) | New York, New York, United States, Washington, District of Columbia, United States | Nov 23 | [Apply](https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4746284005) · [Find the hiring manager](https://warmada.com/job/peregrine-technologies-governance-risk-and-compliance-grc-analyst-washington-d-c-5ecc0ee3-fc14-45e2-8518-0e785a4a2ea6?utm_source=github&utm_medium=list&utm_campaign=legal) |
 
-## San Francisco (15)
+## San Francisco (12)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -48,9 +48,6 @@ A bad listing? Email hello@warmada.com with the link.
 | Persona | Privacy Counsel | San Francisco | Nov 24 | [Apply](https://jobs.ashbyhq.com/persona/8e193862-bf74-41b0-896b-bc913df43793) · [Find the hiring manager](https://warmada.com/job/persona-privacy-counsel-885dff41-39ca-4cfa-8297-4729e6e8f818?utm_source=github&utm_medium=list&utm_campaign=legal) |
 | [Wealth.com](https://warmada.com/companies/wealth-com?utm_source=github&utm_medium=list&utm_campaign=legal) | Product Counsel, Estate Planning | San Francisco, CA | Nov 24 | [Apply](https://jobs.ashbyhq.com/wealth-com/92e17011-1a9d-4d5d-a12f-97b84c3bd630) · [Find the hiring manager](https://warmada.com/job/wealth-com-product-counsel-estate-planning-54bff59f-fb02-4984-afdb-6b2fb1b9390e?utm_source=github&utm_medium=list&utm_campaign=legal) |
 | [Heartflow](https://warmada.com/companies/heartflow?utm_source=github&utm_medium=list&utm_campaign=legal) | Director Clinical Quality and Compliance | San Francisco, California | Nov 24 | [Apply](https://job-boards.greenhouse.io/heartflowinc/jobs/6269310004) · [Find the hiring manager](https://warmada.com/job/heartflow-director-clinical-quality-and-compliance-5de569da-916b-445b-a472-fa766fedeeee?utm_source=github&utm_medium=list&utm_campaign=legal) |
-| Cartesia | Commercial Counsel | \*HQ - San Francisco, CA | Nov 23 | [Apply](https://jobs.ashbyhq.com/cartesia/c7f2a698-9d1a-4f37-b5a0-14dc5bc38a2c) · [Find the hiring manager](https://warmada.com/job/cartesia-commercial-counsel-5eae3b15-a988-40a5-a726-4c198cb5b877?utm_source=github&utm_medium=list&utm_campaign=legal) |
-| [Fastly](https://warmada.com/companies/fastly?utm_source=github&utm_medium=list&utm_campaign=legal) | Tech Compliance Lead (FedRAMP) | Denver, CO; San Francisco, CA | Nov 23 | [Apply](https://www.fastly.com/about/jobs/apply?gh_jid=8407013) · [Find the hiring manager](https://warmada.com/job/fastly-tech-compliance-lead-fedramp-424dbdde-aa9a-43f3-a23c-6df4ff93b35d?utm_source=github&utm_medium=list&utm_campaign=legal) |
-| [OpenAI](https://warmada.com/companies/openai?utm_source=github&utm_medium=list&utm_campaign=legal) | Counsel, Employment | San Francisco | Nov 23 | [Apply](https://jobs.ashbyhq.com/openai/c1241d53-0948-4f27-82fb-18192830dbf1) · [Find the hiring manager](https://warmada.com/job/openai-counsel-employment-b0c44803-10f8-4816-aa95-64241e3fcd8f?utm_source=github&utm_medium=list&utm_campaign=legal) |
 
 ## Austin (3)
 
@@ -68,7 +65,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [Kong](https://warmada.com/companies/kong?utm_source=github&utm_medium=list&utm_campaign=legal) | Senior Corporate Counsel, Commercial | Chicago, United States | Dec 3 | [Apply](https://jobs.ashbyhq.com/kong/59d75b7a-aba3-4f83-954e-177caf2609c3) · [Find the hiring manager](https://warmada.com/job/kong-senior-corporate-counsel-commercial-373cb726-eec6-4310-8ac1-930ffdd4abb9?utm_source=github&utm_medium=list&utm_campaign=legal) |
 | [Jerry.ai](https://warmada.com/companies/jerry-ai?utm_source=github&utm_medium=list&utm_campaign=legal) | Senior Compliance Lead, Insurance Operations | Chicago, Illinois | Nov 27 | [Apply](https://jobs.ashbyhq.com/Jerry.ai/a2f58755-44a1-4eeb-b28f-dc2275037527) · [Find the hiring manager](https://warmada.com/job/jerry-ai-senior-compliance-lead-insurance-operations-e9d2677d-59ea-40df-93c5-4660b4c0f16f?utm_source=github&utm_medium=list&utm_campaign=legal) |
 
-## Los Angeles (6)
+## Los Angeles (5)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -77,7 +74,6 @@ A bad listing? Email hello@warmada.com with the link.
 | [Hadrian Automation](https://warmada.com/companies/hadrian-automation?utm_source=github&utm_medium=list&utm_campaign=legal) | Associate General Counsel, M&amp;A | Los Angeles, CA | Nov 25 | [Apply](https://jobs.ashbyhq.com/hadrian-automation/368ec6f3-8af5-4f8b-82bc-d621ba14a07b) · [Find the hiring manager](https://warmada.com/job/hadrian-automation-associate-general-counsel-m-and-a-b5018f7e-d3b8-49e6-80ea-5dcdd45961fc?utm_source=github&utm_medium=list&utm_campaign=legal) |
 | [Hadrian Automation](https://warmada.com/companies/hadrian-automation?utm_source=github&utm_medium=list&utm_campaign=legal) | Counsel, Debt | Los Angeles, CA | Nov 24 | [Apply](https://jobs.ashbyhq.com/hadrian-automation/30c6bf6d-a43b-4d53-9116-d82623b53172) · [Find the hiring manager](https://warmada.com/job/hadrian-automation-counsel-debt-6144a8e5-2cda-47af-9d2f-98f761b9a5c9?utm_source=github&utm_medium=list&utm_campaign=legal) |
 | [Hadrian Automation](https://warmada.com/companies/hadrian-automation?utm_source=github&utm_medium=list&utm_campaign=legal) | Counsel, Real Estate | Los Angeles, CA | Nov 24 | [Apply](https://jobs.ashbyhq.com/hadrian-automation/e152d9b1-0fbf-485d-b24f-cf8164a652f1) · [Find the hiring manager](https://warmada.com/job/hadrian-automation-counsel-real-estate-cc1e1ff0-71aa-4918-bcf6-454f3a865f03?utm_source=github&utm_medium=list&utm_campaign=legal) |
-| [Hadrian Automation](https://warmada.com/companies/hadrian-automation?utm_source=github&utm_medium=list&utm_campaign=legal) | Counsel, Intellectual Property | Los Angeles, CA | Nov 22 | [Apply](https://jobs.ashbyhq.com/hadrian-automation/8d300218-a859-4db0-ae9e-092d0b722a5d) · [Find the hiring manager](https://warmada.com/job/hadrian-automation-counsel-intellectual-property-9cb4b219-bc38-4e7f-acf9-21d560aa7c62?utm_source=github&utm_medium=list&utm_campaign=legal) |
 
 ## Denver (1)
 
@@ -105,14 +101,13 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [Lyft](https://warmada.com/companies/lyft?utm_source=github&utm_medium=list&utm_campaign=legal) | Associate Counsel, Corporate | Philadelphia, PA | Dec 1 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8966058002?gh_jid=8966058002) · [Find the hiring manager](https://warmada.com/job/lyft-associate-counsel-corporate-8e7a19b8-0345-4ecb-bf77-c2ba65bb3aef?utm_source=github&utm_medium=list&utm_campaign=legal) |
 
-## Remote (17)
+## Remote (13)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | [SentiLink](https://warmada.com/companies/sentilink?utm_source=github&utm_medium=list&utm_campaign=legal) | Senior Commercial Counsel | United States | Dec 4 | [Apply](https://jobs.ashbyhq.com/sentilink/a29f8161-564f-4efd-8aac-4ad74259979c) · [Find the hiring manager](https://warmada.com/job/sentilink-senior-commercial-counsel-e5609034-4b64-47d3-85fe-90d0121e9349?utm_source=github&utm_medium=list&utm_campaign=legal) |
 | [Coinbase](https://warmada.com/companies/coinbase?utm_source=github&utm_medium=list&utm_campaign=legal) | Counsel, Institutional | Remote - USA | Dec 4 | [Apply](https://www.coinbase.com/careers/positions/8432022?gh_jid=8432022) · [Find the hiring manager](https://warmada.com/job/coinbase-counsel-institutional-dc4ff897-4871-4d06-a8a7-929fb57a64b1?utm_source=github&utm_medium=list&utm_campaign=legal) |
 | [Ōura](https://warmada.com/companies/oura?utm_source=github&utm_medium=list&utm_campaign=legal) | Senior IT Controls &amp; Compliance Analyst | Remote - United States | Dec 3 | [Apply](https://job-boards.greenhouse.io/oura/jobs/4531622009) · [Find the hiring manager](https://warmada.com/job/oura-senior-it-controls-and-compliance-analyst-34c93af7-80ab-4bcc-8bd4-590688a25355?utm_source=github&utm_medium=list&utm_campaign=legal) |
-| [Descope](https://warmada.com/companies/descope?utm_source=github&utm_medium=list&utm_campaign=legal) | Senior Security Compliance Analyst | US, Remote | Dec 3 | [Apply](https://job-boards.greenhouse.io/descope/jobs/4532501009) · [Find the hiring manager](https://warmada.com/job/descope-senior-security-compliance-analyst-7d692612-66bb-4555-b9e2-0db0e6deff1a?utm_source=github&utm_medium=list&utm_campaign=legal) |
 | [Omada Health](https://warmada.com/companies/omada-health?utm_source=github&utm_medium=list&utm_campaign=legal) | Director, Legal - Customer Contracting &amp; Business Development | Remote, USA | Dec 2 | [Apply](https://job-boards.greenhouse.io/omadahealth/jobs/8396279) · [Find the hiring manager](https://warmada.com/job/omada-health-director-legal-customer-contracting-and-business-development-808a6311-a77b-462f-a146-5f34579d5608?utm_source=github&utm_medium=list&utm_campaign=legal) |
 | [Homebound](https://warmada.com/companies/homebound?utm_source=github&utm_medium=list&utm_campaign=legal) | Senior Paralegal | Remote, US | Dec 2 | [Apply](https://jobs.ashbyhq.com/Homebound/0194c0aa-2fb2-408d-8b43-032b8ef1ba3d) · [Find the hiring manager](https://warmada.com/job/homebound-senior-paralegal-ff0d0a4e-b420-4b26-a546-adb115405a4c?utm_source=github&utm_medium=list&utm_campaign=legal) |
 | Supabase | Commercial Counsel | Remote, USA | Dec 2 | [Apply](https://jobs.ashbyhq.com/supabase/db6ae71b-6c82-4749-812c-4e5a0e300315) · [Find the hiring manager](https://warmada.com/job/supabase-commercial-counsel-b0ebc30d-df64-45c4-81a9-b7154f8d7828?utm_source=github&utm_medium=list&utm_campaign=legal) |
@@ -123,9 +118,6 @@ A bad listing? Email hello@warmada.com with the link.
 | [OpenLoop Health](https://warmada.com/companies/openloop-health?utm_source=github&utm_medium=list&utm_campaign=legal) | Associate General Counsel, Commercial | United States - Remote | Nov 30 | [Apply](https://jobs.ashbyhq.com/openloophealth/d269fb79-f7f8-4858-85e8-0361ef94f685) · [Find the hiring manager](https://warmada.com/job/openloop-health-associate-general-counsel-commercial-c91935d1-a0e8-416b-a6eb-fb20e508b72a?utm_source=github&utm_medium=list&utm_campaign=legal) |
 | [Tailscale](https://warmada.com/companies/tailscale?utm_source=github&utm_medium=list&utm_campaign=legal) | People Services Partner, Operations &amp; Compliance | Remote (United States) | Nov 26 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4758791005) · [Find the hiring manager](https://warmada.com/job/tailscale-people-services-partner-operations-and-compliance-478646e5-b165-4736-ae24-a9f3393c0ae4?utm_source=github&utm_medium=list&utm_campaign=legal) |
 | [Overjet](https://warmada.com/companies/overjet?utm_source=github&utm_medium=list&utm_campaign=legal) | Legal Counsel | United States, Remote | Nov 24 | [Apply](https://jobs.ashbyhq.com/Overjet/23447766-ae25-4cc9-b83b-41d847563eb7) · [Find the hiring manager](https://warmada.com/job/overjet-legal-counsel-b0c55a4a-7c57-408a-b951-2828579f4a38?utm_source=github&utm_medium=list&utm_campaign=legal) |
-| [Instacart](https://warmada.com/companies/instacart?utm_source=github&utm_medium=list&utm_campaign=legal) | Product Counsel | United States - Remote | Nov 23 | [Apply](https://instacart.careers/job/?gh_jid=8412568) · [Find the hiring manager](https://warmada.com/job/instacart-product-counsel-10633690-60e2-4505-b240-23a442e2274b?utm_source=github&utm_medium=list&utm_campaign=legal) |
-| [OpenLoop Health](https://warmada.com/companies/openloop-health?utm_source=github&utm_medium=list&utm_campaign=legal) | Senior Director, Corporate Counsel | United States - Remote | Nov 23 | [Apply](https://jobs.ashbyhq.com/openloophealth/ba1bd565-ca50-48fb-b8f9-d83e4c4b442a) · [Find the hiring manager](https://warmada.com/job/openloop-health-senior-director-corporate-counsel-0bad95b3-8b38-4e66-9149-4caf5db9596d?utm_source=github&utm_medium=list&utm_campaign=legal) |
-| [Horizon3](https://warmada.com/companies/horizon3?utm_source=github&utm_medium=list&utm_campaign=legal) | Senior Commercial Counsel | US, Remote | Nov 23 | [Apply](https://jobs.ashbyhq.com/horizon3ai/b8482045-970f-4eda-a91f-565a1790e0fc) · [Find the hiring manager](https://warmada.com/job/horizon3-senior-commercial-counsel-65fde0ff-3129-408d-a51b-e5c1e7efd19f?utm_source=github&utm_medium=list&utm_campaign=legal) |
 
 ## Elsewhere in the US (32)
 
